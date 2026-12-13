@@ -1,0 +1,21 @@
+name = "hardin_diffsum_family"
+version = "1.0.0"
+defaultTargets = ["HardinDiffSum"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "625d8914199bc567cca9b91f90e8e5afafa5ae51"   # tag v4.36.0-rc1, the exact commit the proof was checked with
+
+[[lean_lib]]
+name = "HardinDiffSum"
+roots = ["HardinDiffSum.FULL_PROOF", "HardinDiffSum.Two", "HardinDiffSum.Three", "HardinDiffSum.StatementCheck"]
+
+[[lean_lib]]
+name = "HardinDiffSumStatementOnly"
+roots = ["HardinDiffSum.Statement"]
